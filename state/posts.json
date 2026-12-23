@@ -1,9 +1,9 @@
 [
  {
-  "id": "202612221130-23ba37",
+  "id": "202612231130-b9f0a9",
   "status": "preview",
-  "created_at": "2026-12-22T10:43:05.000Z",
-  "due_at": "2026-12-22T11:30:00.000Z",
+  "created_at": "2026-12-23T10:49:11.000Z",
+  "due_at": "2026-12-23T11:30:00.000Z",
   "product_id": "DEMO000002",
   "product_name": "Beispiel LED-Schrankleuchte",
   "category": "Zuhause",
@@ -22,25 +22,26 @@
   ]
  },
  {
-  "id": "202612221730-361a65",
+  "id": "202612231730-4f4e91",
   "status": "preview",
-  "created_at": "2026-12-22T10:43:05.000Z",
-  "due_at": "2026-12-22T17:30:00.000Z",
-  "product_id": "DEMO000002",
-  "product_name": "Beispiel LED-Schrankleuchte",
-  "category": "Zuhause",
+  "created_at": "2026-12-23T10:49:11.000Z",
+  "due_at": "2026-12-23T17:30:00.000Z",
+  "product_id": "DEMO000001",
+  "product_name": "Beispiel Kabel-Organizer",
+  "category": "Schreibtisch",
   "research_query": null,
-  "format": "problem_loesung",
-  "hook": "Schluss mit dunkle Kleiderschränke",
-  "caption": "Werbung | Die Schrankleuchte gegen dunkle Kleiderschränke.\n\nLink in Bio, Produkt Nr. 2. Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.\n\n#werbung #anzeige #amazonfinds #gadgets #zuhause",
-  "title": "Schluss mit dunkle Kleiderschränke",
+  "format": "gruende",
+  "hook": "4 Gründe für der Kabel-Organizer",
+  "caption": "Werbung | Der Kabel-Organizer gegen Kabelsalat am Schreibtisch.\n\nLink in Bio, Produkt Nr. 1. Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.\n\n#werbung #anzeige #amazonfinds #gadgets #schreibtisch",
+  "title": "4 Gründe für der Kabel-Organizer",
   "generator": "fallback",
   "images": [
    "01.jpg",
    "02.jpg",
    "03.jpg",
    "04.jpg",
-   "05.jpg"
+   "05.jpg",
+   "06.jpg"
   ]
  }
 ]
